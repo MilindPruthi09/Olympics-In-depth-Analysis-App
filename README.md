@@ -181,4 +181,4 @@ python tests/test_helper.py     # synthetic unit tests, no dataset needed
 
 ## Author
 
-Milind Pruthi — [GitHub](https://github.com/MilindPruthi09) · [LinkedIn](TODO-add-link)
+Milind Pruthi — [GitHub](https://github.com/MilindPruthi09) · [LinkedIn](https://www.linkedin.com/in/milind-pruthi-5a0944216/)
